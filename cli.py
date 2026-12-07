@@ -418,7 +418,7 @@ def cmd_wake(_args):
 def cmd_raw(args):
     from muse import ROUTES
     if args.method not in ROUTES:
-        print(f"unknown method '{args.method}' (see routes.json for the 258 known methods)",
+        print(f"unknown method '{args.method}' (see routes.json for the 259 known methods)",
               file=sys.stderr)
         sys.exit(2)
     try:

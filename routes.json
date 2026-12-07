@@ -1406,5 +1406,10 @@
   "path": "/themes/subscribe",
   "noiseOnly": true,
   "streamMode": "subscription"
+ },
+ {
+  "method": "peers.status",
+  "http": "GET",
+  "path": "/peers/status"
  }
 ]

@@ -84,7 +84,7 @@ muse-cli wake
 
 ## Escape hatch
 
-`muse-cli raw <method> --body '{...}' [--param k=v]` calls any of the 258
+`muse-cli raw <method> --body '{...}' [--param k=v]` calls any of the 259
 gateway methods in `routes.json`. Prefer the named commands above; use raw
 only for methods with no wrapper.
 
