@@ -1411,5 +1411,60 @@
   "method": "peers.status",
   "http": "GET",
   "path": "/peers/status"
+ },
+ {
+  "method": "meetings.transcript",
+  "http": "GET",
+  "path": "/api/meetings/{chat_id}/transcript"
+ },
+ {
+  "method": "meetings.post",
+  "http": "POST",
+  "path": "/api/meetings/{chat_id}/post"
+ },
+ {
+  "method": "meetings.ask",
+  "http": "POST",
+  "path": "/api/meetings/{chat_id}/ask"
+ },
+ {
+  "method": "meetings.wrap_up",
+  "http": "POST",
+  "path": "/api/meetings/{chat_id}/wrap_up"
+ },
+ {
+  "method": "meetings.leave",
+  "http": "POST",
+  "path": "/api/meetings/{chat_id}/leave"
+ },
+ {
+  "method": "muse_games.host_status",
+  "http": "GET",
+  "path": "/api/game/host/status"
+ },
+ {
+  "method": "muse_games.invite_state",
+  "http": "GET",
+  "path": "/api/game/invites/{share_id}/state"
+ },
+ {
+  "method": "muse_games.playing",
+  "http": "GET",
+  "path": "/api/games/{slug}/playing"
+ },
+ {
+  "method": "muse_games.host_link.send",
+  "http": "POST",
+  "path": "/api/game/platform/host?client={client}&token={token}"
+ },
+ {
+  "method": "muse_games.host_link.poll",
+  "http": "GET",
+  "path": "/api/game/platform/host?client={client}&token={token}&wait={wait}"
+ },
+ {
+  "method": "muse_games.cover",
+  "http": "GET",
+  "path": "/api/game/platform/games/{name}/cover?token={token}"
  }
 ]
